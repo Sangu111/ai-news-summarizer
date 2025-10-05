@@ -22,7 +22,8 @@ AI News Summarizer is an AI-powered Python tool that automatically scrapes the l
 ├── scraper.py       # News scraper logic
 ├── ai_model.py      # AI summarizer logic
 ├── requirements.txt # Python dependencies
-└── Output.png       # App screenshot
+├── Result.png       # App screenshot
+└── data/            # Data output/storage folder
 ```
 
 ---
@@ -73,7 +74,7 @@ Follow these steps to set up AI News Summarizer on your local machine:
 
 ### 🎉 App Screenshot
 
-![App Screenshot](Output.png)
+![App Screenshot](Result.png)
 
 ---
 
