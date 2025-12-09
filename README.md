@@ -106,6 +106,14 @@ The app will open in your browser at `http://localhost:8502` (or the port shown 
 - **Original Snippets** — View original article content from RSS feeds
 - **Table View** — Compact tabular view of all articles
 
+## Screenshots
+
+### Main App Interface
+
+![AI News Summarizer App](screencapture-localhost-8502-2025-12-09-19_49_34.png)
+
+*The app interface showing search bar, news cards with AI summaries, estimated reading time (⏱️), text-to-speech button (🔊), and WhatsApp share functionality.*
+
 ## Key Technologies Explained
 
 ### Estimated Reading Time
