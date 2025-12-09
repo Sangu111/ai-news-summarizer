@@ -134,15 +134,6 @@ The app will open in your browser at `http://localhost:8502` (or the port shown 
 - Abstractive summarization: generates new concise text rather than extracting sentences
 - First run downloads model weights (~3-5 minutes); subsequent runs are faster due to caching
 
-## Notes for Academic Submission
-
-- **Intended Use**: This project is designed for academic demonstration and learning
-- **Data Sources**: Uses public RSS feeds from major news outlets
-- **Model**: Pre-trained transformer model from Hugging Face
-- **Performance**: First run downloads model weights (~3-5 minutes); subsequent runs are faster
-- **Internet Required**: App requires internet connection to fetch RSS feeds and generate TTS audio
-- **Disclaimer**: Summarization quality depends on the AI model and input article length
-
 ## Common Issues & Troubleshooting
 
 | Issue | Solution |
