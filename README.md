@@ -161,6 +161,4 @@ This project is provided for academic and educational use. See `LICENSE` for det
 
 ---
 
-**Created for**: Academic MCA Project  
-**Last Updated**: December 2025
 
